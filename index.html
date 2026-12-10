@@ -14,6 +14,10 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.5}
 header{background:var(--pri);color:#fff;padding:14px 14px 12px;position:sticky;top:0;z-index:5}
 header h1{margin:0 0 8px;font-size:18px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.brand{direction:ltr;text-align:left;order:2;line-height:1.1}
+.brand b{display:block;font-size:15px;letter-spacing:.3px}
+.brand small{display:block;font-size:9px;opacity:.8;margin-top:2px}
 #q{width:100%;padding:12px 14px;font-size:17px;border:0;border-radius:10px;font-family:inherit;background:#fff;color:#12302f}
 main{max-width:900px;margin:0 auto;padding:12px}
 .hint{color:var(--mut);font-size:13px;margin:4px 2px 10px}
@@ -44,18 +48,17 @@ main{max-width:900px;margin:0 auto;padding:12px}
 </style>
 </head>
 
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M2MPSLBG"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-FBDBHG0BRW');
 </script>
-
 
 
 <body>
 <header>
-<h1>اختيار الباندل للضيف</h1>
+<div class="top"><h1>اختيار الباندل للضيف</h1><div class="brand"><b>Jeddah Team</b><small>محمد ابوالعطا</small></div></div>
 <input id="q" type="search" placeholder="اكتب اسم المنتج اللي الضيف أخده… (مثال: telfast)" autocomplete="off">
 </header>
 <main>
